@@ -7,6 +7,7 @@ export function SiteSchema() {
     "@type": "RealEstateAgent",
     name: SITE_NAME,
     url: SITE_URL,
+    image: `${SITE_URL}/images/og/og-default.webp`,
     telephone: PHONE_TEL,
     areaServed: {
       "@type": "Place",

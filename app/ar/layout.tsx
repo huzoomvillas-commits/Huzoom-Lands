@@ -11,7 +11,7 @@ import {
   GoogleTagManagerNoScript,
   GoogleTagManagerScript,
 } from "@/components/GoogleTagManager";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, GOOGLE_SITE_VERIFICATION } from "@/lib/constants";
 
 const cairo = Cairo({
   variable: "--font-cairo",
@@ -35,6 +35,9 @@ export const metadata: Metadata = {
   description:
     "بوابة استشارية مستقلة لبيع الأراضي والقطع في Huzoom Lusail واللوسيل، قطر. قارن مساحات القطع السكنية والتجارية والأسعار وتفاصيل الاستثمار بالتملّك الحر.",
   robots: { index: true, follow: true },
+  ...(GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: GOOGLE_SITE_VERIFICATION } }
+    : {}),
   openGraph: {
     type: "website",
     siteName: "Huzoom Lands",
@@ -43,12 +46,21 @@ export const metadata: Metadata = {
     title: "أرض للبيع في Huzoom Lusail، قطر | هزوم لاندز",
     description:
       "بوابة استشارية مستقلة لبيع الأراضي والقطع في Huzoom Lusail واللوسيل، قطر.",
+    images: [
+      {
+        url: "/images/og/og-default-ar.webp",
+        width: 1200,
+        height: 630,
+        alt: "هزوم لاندز — أرض للبيع في Huzoom Lusail، قطر",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "أرض للبيع في Huzoom Lusail، قطر | هزوم لاندز",
     description:
       "بوابة استشارية مستقلة لبيع الأراضي والقطع في Huzoom Lusail واللوسيل، قطر.",
+    images: ["/images/og/og-default-ar.webp"],
   },
 };
 

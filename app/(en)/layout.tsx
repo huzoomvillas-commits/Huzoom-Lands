@@ -11,7 +11,7 @@ import {
   GoogleTagManagerNoScript,
   GoogleTagManagerScript,
 } from "@/components/GoogleTagManager";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, GOOGLE_SITE_VERIFICATION } from "@/lib/constants";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -34,6 +34,9 @@ export const metadata: Metadata = {
   description:
     "Independent advisory portal for land and plots for sale in Huzoom Lusail and Lusail, Qatar. Compare residential and commercial plot sizes, pricing and freehold investment details.",
   robots: { index: true, follow: true },
+  ...(GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: GOOGLE_SITE_VERIFICATION } }
+    : {}),
   openGraph: {
     type: "website",
     siteName: "Huzoom Lands",
@@ -41,12 +44,21 @@ export const metadata: Metadata = {
     title: "Land for Sale in Huzoom Lusail, Qatar | Huzoom Lands",
     description:
       "Independent advisory portal for land and plots for sale in Huzoom Lusail and Lusail, Qatar.",
+    images: [
+      {
+        url: "/images/og/og-default.webp",
+        width: 1200,
+        height: 630,
+        alt: "Huzoom Lands — Land for Sale in Huzoom Lusail, Qatar",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Land for Sale in Huzoom Lusail, Qatar | Huzoom Lands",
     description:
       "Independent advisory portal for land and plots for sale in Huzoom Lusail and Lusail, Qatar.",
+    images: ["/images/og/og-default.webp"],
   },
 };
 

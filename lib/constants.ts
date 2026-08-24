@@ -1,6 +1,12 @@
 export const SITE_URL = "https://huzoomlands.com";
 export const SITE_NAME = "Huzoom Lands";
 
+// TODO: Paste the content value of the Google Search Console HTML-tag
+// verification meta tag here once you add the property (see
+// https://search.google.com/search-console -> Add Property -> URL prefix
+// -> HTML tag). Leave empty to omit the meta tag.
+export const GOOGLE_SITE_VERIFICATION = "";
+
 // TODO: Confirm the Call Us number — currently reusing the WhatsApp number below.
 export const PHONE_DISPLAY = "+974 7089 6755";
 export const PHONE_TEL = "+97470896755";
