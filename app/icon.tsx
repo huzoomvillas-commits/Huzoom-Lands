@@ -14,13 +14,22 @@ export default function Icon() {
           alignItems: "center",
           justifyContent: "center",
           background: "#1A1A1A",
-          color: "#D4AF37",
-          fontSize: 38,
-          fontWeight: 700,
-          fontFamily: "Georgia, serif",
+          border: "3px solid #D4AF37",
+          borderRadius: 14,
+          boxSizing: "border-box",
         }}
       >
-        H
+        <span
+          style={{
+            color: "#D4AF37",
+            fontSize: 34,
+            fontWeight: 800,
+            letterSpacing: -1,
+            fontFamily: "Arial, Helvetica, sans-serif",
+          }}
+        >
+          H
+        </span>
       </div>
     ),
     size
