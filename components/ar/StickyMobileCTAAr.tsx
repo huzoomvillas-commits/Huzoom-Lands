@@ -1,0 +1,27 @@
+"use client";
+
+import { PHONE_TEL, WHATSAPP_LINK_AR } from "@/lib/ar";
+import { trackPhoneClick, trackWhatsappClick } from "@/lib/analytics";
+
+export function StickyMobileCTAAr() {
+  return (
+    <div className="fixed inset-x-0 bottom-0 z-50 flex md:hidden border-t border-gold/40 bg-white shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
+      <a
+        href={`tel:${PHONE_TEL}`}
+        onClick={() => trackPhoneClick("sticky_mobile_bar_ar")}
+        className="flex flex-1 items-center justify-center gap-2 border-e border-charcoal/10 bg-charcoal py-3.5 text-sm font-bold text-cream transition-transform duration-150 active:scale-[0.97]"
+      >
+        اتصل بمستشار العقارات
+      </a>
+      <a
+        href={WHATSAPP_LINK_AR}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => trackWhatsappClick("sticky_mobile_bar_ar")}
+        className="flex flex-1 items-center justify-center gap-2 bg-gold py-3.5 text-sm font-bold text-charcoal transition-transform duration-150 active:scale-[0.97]"
+      >
+        تواصل عبر واتساب
+      </a>
+    </div>
+  );
+}
